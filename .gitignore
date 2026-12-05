@@ -1,2 +1,4 @@
 secrets.h
-*.secret.h
+build/
+*.bin
+*.elf
